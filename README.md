@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pjraowarrior021-gif.github.io/my-portfolio-website/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-Open_Studio-C2410C?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <a href="https://pjraowarrior021-gif.github.io/My-Portfolio-Website/"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-Open_Studio-C2410C?style=flat-square&logo=githubpages&logoColor=white" /></a>
   <img alt="React 19" src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0.187-111827?style=flat-square&logo=threedotjs&logoColor=white" />
   <img alt="Tailwind CSS v4" src="https://img.shields.io/badge/Tailwind-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pjraowarrior021-gif.github.io/my-portfolio-website/">Live Demo</a> ·
+  <a href="https://pjraowarrior021-gif.github.io/My-Portfolio-Website/">Live Demo</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#what-it-does">What it does</a> ·
   <a href="#run-it-locally">Setup</a> ·
@@ -62,8 +62,8 @@
 ### Steps
 
 ```bash
-git clone https://github.com/pjraowarrior021-gif/my-portfolio-website.git
-cd my-portfolio-website
+git clone https://github.com/pjraowarrior021-gif/My-Portfolio-Website.git
+cd My-Portfolio-Website
 npm ci
 npm run dev
 ```
